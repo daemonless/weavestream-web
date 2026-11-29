@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-16T22:59:35Z",
+  "generated": "2026-11-29T21:55:49Z",
   "image": "weavestream-web",
   "tags": {
     "latest": {
-      "app_version": "1.13.2",
+      "app_version": "1.14.0",
       "arch": "amd64",
-      "generated": "2026-11-16T22:58:04Z",
+      "generated": "2026-11-29T21:54:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -77,7 +77,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -105,7 +105,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -147,14 +147,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -168,7 +168,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -238,7 +238,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -281,6 +281,13 @@
             ],
             "name": "curl",
             "version": "8.23.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -433,6 +440,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1801,17 +1815,17 @@
           {
             "name": "@next/env",
             "purl": "",
-            "version": "16.4.3"
+            "version": "16.4.6"
           },
           {
             "name": "@next/eslint-plugin-next",
             "purl": "",
-            "version": "16.4.3"
+            "version": "16.4.6"
           },
           {
             "name": "@next/swc-wasm-nodejs",
             "purl": "",
-            "version": "16.4.3"
+            "version": "16.4.6"
           },
           {
             "name": "@noble/ciphers",
@@ -3141,7 +3155,7 @@
           {
             "name": "argon2",
             "purl": "",
-            "version": "0.45.1"
+            "version": "0.45.2"
           },
           {
             "name": "argparse",
@@ -4271,7 +4285,7 @@
           {
             "name": "eslint-config-next",
             "purl": "",
-            "version": "16.4.3"
+            "version": "16.4.6"
           },
           {
             "name": "eslint-import-resolver-node",
@@ -5956,7 +5970,7 @@
           {
             "name": "next",
             "purl": "",
-            "version": "16.4.3"
+            "version": "16.4.6"
           },
           {
             "name": "node-abort-controller",
@@ -7601,7 +7615,7 @@
           {
             "name": "weavestream",
             "purl": "",
-            "version": "1.13.2"
+            "version": "1.14.0"
           },
           {
             "name": "webidl-conversions",
@@ -7857,7 +7871,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 64,
+        "freebsd": 66,
         "go": 0,
         "java": 0,
         "node": 1476,
@@ -7865,7 +7879,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 1540
+        "total": 1542
       }
     }
   }
