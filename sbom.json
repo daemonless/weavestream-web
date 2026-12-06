@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:29:04Z",
+  "generated": "2026-12-06T22:15:20Z",
   "image": "weavestream-web",
   "tags": {
     "latest": {
-      "app_version": "1.15.0",
+      "app_version": "1.16.0",
       "arch": "amd64",
-      "generated": "2026-12-03T10:27:55Z",
+      "generated": "2026-12-06T22:13:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -323,7 +323,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -432,7 +432,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -4145,7 +4145,7 @@
           {
             "name": "dompurify",
             "purl": "",
-            "version": "3.4.17"
+            "version": "3.5.1"
           },
           {
             "name": "dotenv",
@@ -4715,7 +4715,7 @@
           {
             "name": "handlebars",
             "purl": "",
-            "version": "4.7.9"
+            "version": "4.7.10"
           },
           {
             "name": "happy-dom",
@@ -7615,7 +7615,7 @@
           {
             "name": "weavestream",
             "purl": "",
-            "version": "1.15.0"
+            "version": "1.16.0"
           },
           {
             "name": "webidl-conversions",
