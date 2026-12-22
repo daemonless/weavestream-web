@@ -5,7 +5,10 @@
 # --------------------------------------------------------------------------
 
 ARG BASE_VERSION=latest
-FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
+ARG FREEBSD_ARCH=amd64
+
+# --- Stage 1a: amd64 builder (builds from source) ---
+FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder-amd64
 
 ARG FREEBSD_ARCH=amd64
 ARG PACKAGES="node24 npm-node24 ca_root_nss FreeBSD-clang FreeBSD-lld gmake pkgconf"
@@ -14,7 +17,8 @@ ARG UPSTREAM_JQ=".tag_name"
 
 ENV PNPM_HOME="/pnpm" \
     PATH="/pnpm:$PATH" \
-    COREPACK_ENABLE_DOWNLOAD_PROMPT=0
+    COREPACK_ENABLE_DOWNLOAD_PROMPT=0 \
+    NODE_OPTIONS="--max-old-space-size=4096"
 
 RUN pkg update && pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
@@ -48,7 +52,20 @@ RUN corepack enable && \
     sed -i '' 's/\[0, 200, 400, 800, 1500, 2400\]/[0, 200, 400]/' apps/web/src/lib/server-api/core.ts && \
     cd apps/web && node scripts/check-mobile-bundle.mjs && ./node_modules/.bin/next build --webpack && \
     rm -rf .next/cache && \
-    cd /repo && CI=true pnpm install --prod
+    cd /repo && CI=true pnpm install --prod && \
+    mkdir -p /app/apps/web && \
+    mv /repo/node_modules /app/node_modules && \
+    mv /repo/package.json /app/package.json && \
+    mv /repo/apps/web/.next /repo/apps/web/public /repo/apps/web/mobile-shell \
+       /repo/apps/web/package.json /repo/apps/web/next.config.js \
+       /repo/apps/web/node_modules /app/apps/web/
+
+# --- Stage 1b: aarch64 builder (reuses pure-JS Next.js /app from published amd64 image) ---
+# @weavestream/mobile uses Vite/rolldown which has no freebsd-arm64 npm binding;
+# the runtime payload under /app is pure JS + static assets.
+FROM --platform=freebsd/amd64 ghcr.io/daemonless/weavestream-web:latest AS builder-aarch64
+
+FROM builder-${FREEBSD_ARCH} AS builder
 
 # ───── runner ─────
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
@@ -84,15 +101,7 @@ ENV NODE_ENV=production \
 
 WORKDIR /app
 
-COPY --from=builder --chown=bsd:bsd /app/version /app/version
-COPY --from=builder --chown=bsd:bsd /repo/node_modules ./node_modules
-COPY --from=builder --chown=bsd:bsd /repo/apps/web/.next ./apps/web/.next
-COPY --from=builder --chown=bsd:bsd /repo/apps/web/public ./apps/web/public
-COPY --from=builder --chown=bsd:bsd /repo/apps/web/mobile-shell ./apps/web/mobile-shell
-COPY --from=builder --chown=bsd:bsd /repo/apps/web/package.json ./apps/web/package.json
-COPY --from=builder --chown=bsd:bsd /repo/apps/web/next.config.js ./apps/web/next.config.js
-COPY --from=builder --chown=bsd:bsd /repo/apps/web/node_modules ./apps/web/node_modules
-COPY --from=builder --chown=bsd:bsd /repo/package.json ./package.json
+COPY --from=builder --chown=bsd:bsd /app /app
 
 COPY root/ /
 
