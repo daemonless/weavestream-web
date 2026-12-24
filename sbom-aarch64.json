@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T16:03:06Z",
+  "generated": "2026-12-24T21:13:29Z",
   "image": "weavestream-web",
   "tags": {
     "latest-aarch64": {
       "app_version": "1.19.1",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:02:18Z",
+      "generated": "2026-12-24T21:12:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
