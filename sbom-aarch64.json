@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T14:57:14Z",
+  "generated": "2026-12-27T23:25:37Z",
   "image": "weavestream-web",
   "tags": {
     "latest-aarch64": {
-      "app_version": "1.20.0",
+      "app_version": "1.21.0",
       "arch": "aarch64",
-      "generated": "2026-12-27T14:56:14Z",
+      "generated": "2026-12-27T23:24:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -440,7 +440,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -7584,7 +7584,7 @@
           {
             "name": "weavestream",
             "purl": "",
-            "version": "1.20.0"
+            "version": "1.21.0"
           },
           {
             "name": "webidl-conversions",
