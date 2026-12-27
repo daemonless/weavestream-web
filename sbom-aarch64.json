@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T14:29:13Z",
+  "generated": "2026-12-27T14:57:14Z",
   "image": "weavestream-web",
   "tags": {
     "latest-aarch64": {
-      "app_version": "1.19.1",
+      "app_version": "1.20.0",
       "arch": "aarch64",
-      "generated": "2026-12-27T14:28:04Z",
+      "generated": "2026-12-27T14:56:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7584,7 +7584,7 @@
           {
             "name": "weavestream",
             "purl": "",
-            "version": "1.19.1"
+            "version": "1.20.0"
           },
           {
             "name": "webidl-conversions",
