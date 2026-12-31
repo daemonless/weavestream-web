@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T23:18:56Z",
+  "generated": "2026-12-31T23:53:51Z",
   "image": "weavestream-web",
   "tags": {
     "latest-amd64": {
-      "app_version": "1.21.0",
+      "app_version": "1.22.0",
       "arch": "amd64",
-      "generated": "2026-12-27T23:17:33Z",
+      "generated": "2026-12-31T23:52:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -279,6 +279,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -518,12 +525,12 @@
           {
             "name": "@babel/code-frame",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.20"
           },
           {
             "name": "@babel/compat-data",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.17"
           },
           {
             "name": "@babel/core",
@@ -533,7 +540,7 @@
           {
             "name": "@babel/generator",
             "purl": "",
-            "version": "7.29.8"
+            "version": "7.29.21"
           },
           {
             "name": "@babel/helper-annotate-as-pure",
@@ -543,7 +550,7 @@
           {
             "name": "@babel/helper-compilation-targets",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.17"
           },
           {
             "name": "@babel/helper-create-class-features-plugin",
@@ -563,7 +570,7 @@
           {
             "name": "@babel/helper-globals",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.17"
           },
           {
             "name": "@babel/helper-member-expression-to-functions",
@@ -573,12 +580,12 @@
           {
             "name": "@babel/helper-module-imports",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.17"
           },
           {
             "name": "@babel/helper-module-transforms",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.20"
           },
           {
             "name": "@babel/helper-optimise-call-expression",
@@ -588,7 +595,7 @@
           {
             "name": "@babel/helper-plugin-utils",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.17"
           },
           {
             "name": "@babel/helper-remap-async-to-generator",
@@ -613,12 +620,12 @@
           {
             "name": "@babel/helper-validator-identifier",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.20"
           },
           {
             "name": "@babel/helper-validator-option",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.17"
           },
           {
             "name": "@babel/helper-wrap-function",
@@ -628,7 +635,7 @@
           {
             "name": "@babel/helpers",
             "purl": "",
-            "version": "7.29.10"
+            "version": "7.29.20"
           },
           {
             "name": "@babel/parser",
@@ -1038,7 +1045,7 @@
           {
             "name": "@babel/template",
             "purl": "",
-            "version": "7.29.7"
+            "version": "7.29.17"
           },
           {
             "name": "@babel/traverse",
@@ -1308,7 +1315,7 @@
           {
             "name": "@eslint-community/eslint-utils",
             "purl": "",
-            "version": "4.9.1"
+            "version": "4.10.1"
           },
           {
             "name": "@eslint-community/regexpp",
@@ -1353,7 +1360,7 @@
           {
             "name": "@floating-ui/core",
             "purl": "",
-            "version": "1.8.0"
+            "version": "1.8.1"
           },
           {
             "name": "@floating-ui/dom",
@@ -1363,7 +1370,7 @@
           {
             "name": "@floating-ui/utils",
             "purl": "",
-            "version": "0.2.12"
+            "version": "0.2.13"
           },
           {
             "name": "@fontsource/geist-mono",
@@ -1508,7 +1515,7 @@
           {
             "name": "@isaacs/nonrecursive-glob-match",
             "purl": "",
-            "version": "1.1.9"
+            "version": "1.1.14"
           },
           {
             "name": "@istanbuljs/load-nyc-config",
@@ -1778,17 +1785,17 @@
           {
             "name": "@nestjs/common",
             "purl": "",
-            "version": "11.2.14"
+            "version": "11.2.15"
           },
           {
             "name": "@nestjs/core",
             "purl": "",
-            "version": "11.2.14"
+            "version": "11.2.15"
           },
           {
             "name": "@nestjs/platform-express",
             "purl": "",
-            "version": "11.2.14"
+            "version": "11.2.15"
           },
           {
             "name": "@nestjs/schematics",
@@ -1798,7 +1805,7 @@
           {
             "name": "@nestjs/testing",
             "purl": "",
-            "version": "11.2.14"
+            "version": "11.2.15"
           },
           {
             "name": "@nestjs/throttler",
@@ -1893,17 +1900,17 @@
           {
             "name": "@oxc-parser/binding-freebsd-x64",
             "purl": "",
-            "version": "0.155.0"
+            "version": "0.162.0"
           },
           {
             "name": "@oxc-project/types",
             "purl": "",
-            "version": "0.155.0"
+            "version": "0.162.0"
           },
           {
             "name": "@oxc-resolver/binding-freebsd-x64",
             "purl": "",
-            "version": "11.24.2"
+            "version": "11.25.0"
           },
           {
             "name": "@paralleldrive/cuid2",
@@ -2119,6 +2126,11 @@
             "name": "@sinonjs/fake-timers",
             "purl": "",
             "version": "15.4.0"
+          },
+          {
+            "name": "@standard-schema/spec",
+            "purl": "",
+            "version": "1.1.0"
           },
           {
             "name": "@swc/helpers",
@@ -2423,7 +2435,7 @@
           {
             "name": "@types/babel__generator",
             "purl": "",
-            "version": "7.27.0"
+            "version": "7.27.1"
           },
           {
             "name": "@types/babel__template",
@@ -2878,62 +2890,62 @@
           {
             "name": "@typescript-eslint/eslint-plugin",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/parser",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/project-service",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/scope-manager",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/tsconfig-utils",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/type-utils",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/types",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/typescript-estree",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/utils",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@typescript-eslint/visitor-keys",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "@uiw/codemirror-extensions-basic-setup",
             "purl": "",
-            "version": "4.25.12"
+            "version": "4.25.15"
           },
           {
             "name": "@uiw/react-codemirror",
             "purl": "",
-            "version": "4.25.12"
+            "version": "4.25.15"
           },
           {
             "name": "@ungap/structured-clone",
@@ -4558,7 +4570,7 @@
           {
             "name": "formatly",
             "purl": "",
-            "version": "0.11.4"
+            "version": "0.14.1"
           },
           {
             "name": "formidable",
@@ -4658,12 +4670,12 @@
           {
             "name": "get-tsconfig",
             "purl": "",
-            "version": "4.14.3"
+            "version": "4.14.8"
           },
           {
             "name": "glob",
             "purl": "",
-            "version": "14.0.9"
+            "version": "15.0.20"
           },
           {
             "name": "glob-parent",
@@ -4684,6 +4696,11 @@
             "name": "globalthis",
             "purl": "",
             "version": "1.0.4"
+          },
+          {
+            "name": "globster",
+            "purl": "",
+            "version": "1.0.2"
           },
           {
             "name": "gopd",
@@ -5303,7 +5320,7 @@
           {
             "name": "jose",
             "purl": "",
-            "version": "6.2.12"
+            "version": "6.3.1"
           },
           {
             "name": "joycon",
@@ -5318,7 +5335,7 @@
           {
             "name": "js-yaml",
             "purl": "",
-            "version": "3.15.2"
+            "version": "3.15.3"
           },
           {
             "name": "jsdom",
@@ -5408,7 +5425,7 @@
           {
             "name": "knip",
             "purl": "",
-            "version": "6.43.0"
+            "version": "6.58.0"
           },
           {
             "name": "koa",
@@ -5873,17 +5890,12 @@
           {
             "name": "minimatch",
             "purl": "",
-            "version": "11.0.19"
+            "version": "11.0.31"
           },
           {
             "name": "minimist",
             "purl": "",
             "version": "1.2.8"
-          },
-          {
-            "name": "minipass",
-            "purl": "",
-            "version": "7.1.3"
           },
           {
             "name": "ms",
@@ -6118,12 +6130,12 @@
           {
             "name": "oxc-parser",
             "purl": "",
-            "version": "0.155.0"
+            "version": "0.162.0"
           },
           {
             "name": "oxc-resolver",
             "purl": "",
-            "version": "11.24.2"
+            "version": "11.25.0"
           },
           {
             "name": "p-limit",
@@ -6143,7 +6155,7 @@
           {
             "name": "package-manager-detector",
             "purl": "",
-            "version": "1.8.0"
+            "version": "1.10.0"
           },
           {
             "name": "pako",
@@ -6164,6 +6176,11 @@
             "name": "parse-json",
             "purl": "",
             "version": "5.2.0"
+          },
+          {
+            "name": "parse-standard-args",
+            "purl": "",
+            "version": "0.6.0"
           },
           {
             "name": "parse5",
@@ -6198,7 +6215,7 @@
           {
             "name": "path-scurry",
             "purl": "",
-            "version": "3.0.3"
+            "version": "4.1.8"
           },
           {
             "name": "path-to-regexp",
@@ -6533,7 +6550,7 @@
           {
             "name": "react-resizable-panels",
             "purl": "",
-            "version": "4.27.5"
+            "version": "4.28.1"
           },
           {
             "name": "react-style-singleton",
@@ -7358,7 +7375,7 @@
           {
             "name": "typescript-eslint",
             "purl": "",
-            "version": "8.71.0"
+            "version": "8.77.0"
           },
           {
             "name": "uglify-js",
@@ -7378,7 +7395,7 @@
           {
             "name": "unbash",
             "purl": "",
-            "version": "6.0.1"
+            "version": "6.0.6"
           },
           {
             "name": "unbox-primitive",
@@ -7553,7 +7570,7 @@
           {
             "name": "vite-plugin-pwa",
             "purl": "",
-            "version": "1.3.0"
+            "version": "2.0.0"
           },
           {
             "name": "w3c-keyname",
@@ -7583,7 +7600,7 @@
           {
             "name": "weavestream",
             "purl": "",
-            "version": "1.21.0"
+            "version": "1.22.0"
           },
           {
             "name": "webidl-conversions",
@@ -7758,7 +7775,7 @@
           {
             "name": "ws",
             "purl": "",
-            "version": "8.23.1"
+            "version": "8.23.4"
           },
           {
             "name": "xml-name-validator",
@@ -7839,15 +7856,15 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 65,
+        "freebsd": 66,
         "go": 0,
         "java": 0,
-        "node": 1471,
+        "node": 1473,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 1536
+        "total": 1539
       }
     }
   }
